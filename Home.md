@@ -1,6 +1,6 @@
 # Chess - gui game
 > I created a chess game that you can play with a friend or against a computer, you can climb in the ranking of the best players.
-> Live demo [_here_](https://www.example.com). <!-- If you have the project hosted somewhere, include the link here. -->
+
 
 ## Table of Contents
 * [General Info](#general-information)
