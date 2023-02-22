@@ -1,5 +1,5 @@
 # Chess - gui game
-> Outline a brief description of your project.
+> I created a chess game that you can play with a friend or against a computer, you can climb in the ranking of the best players.
 > Live demo [_here_](https://www.example.com). <!-- If you have the project hosted somewhere, include the link here. -->
 
 ## Table of Contents
@@ -17,74 +17,61 @@
 
 
 ## General Information
-- Provide general information about your project here.
-- What problem does it (intend to) solve?
-- What is the purpose of your project?
-- Why did you undertake it?
+- Chess is a game created in Java, it uses a swing gui, the computer makes moves using the minimax algorithm, after entering and confirming the nickname, you can check the ranking of players. There are three colors of the chessboard to choose from.
+- I undertook to create this project because I want to become a java junior developer.
 <!-- You don't have to answer all the questions - just the ones relevant to your project. -->
 
 
 ## Technologies Used
-- Tech 1 - version 1.0
-- Tech 2 - version 2.0
-- Tech 3 - version 3.0
+- Java SE Development Kit 17.0.2
 
 
 ## Features
 List the ready features here:
-- Awesome feature 1
-- Awesome feature 2
-- Awesome feature 3
+- Nickname introduction
+- Plays against another player locally
+- Playing against the computer
+- Choice of white or black pieces
+- Checkerboard color selection
+- Live database with top players
+- Available moves on the chessboard of individual pieces
+- Last move is highlighted
+- Sound and visual effects
 
 
 ## Screenshots
-![point](https://user-images.githubusercontent.com/56951671/220772169-85eb6895-f8da-47a3-960a-067c6e2432d9.png)
+![chessScreenshot](https://user-images.githubusercontent.com/56951671/220776668-5c313dd8-4ab2-48c6-9062-80210bd31485.png)
 <!-- If you have screenshots you'd like to share, include them here. -->
 
 
 
 ## Setup
-What are the project requirements/dependencies? Where are they listed? A requirements.txt or a Pipfile.lock file perhaps? Where is it located?
+To run the game, download the chessApp.zip file from this link, then extract it, the Chess.exe boot file is in the chessApp/bin/ folder.
+![chessFolderScreenshot](https://user-images.githubusercontent.com/56951671/220777815-38a15a68-f325-46d9-8786-f1be04494df6.png)
 
-Proceed to describe how to install / setup one's local environment / get started with the project.
 
 
 ## Usage
-How does one go about using it?
-Provide various use cases and code examples here.
+In order to win against the computer and climb up the rank of players, you need to know the rules of chess, create a new game, choose a game against the computer and the color of the pieces we want to play, then by choosing specific pieces and the squares to go to, we must make the enemy king not will have nowhere to run.
 
-`write-your-code-here`
+<!-- `write-your-code-here` -->
 
 
 ## Project Status
-Project is: _in progress_ / _complete_ / _no longer being worked on_. If you are no longer working on it, provide reasons why.
+Project is complete. Optionally, in the future, new features can be added.
 
 
 ## Room for Improvement
-Include areas you believe need improvement / could be improved. Also add TODOs for future development.
 
-Room for improvement:
-- Improvement to be done 1
-- Improvement to be done 2
-
-To do:
-- Feature to be added 1
-- Feature to be added 2
+Optionall new features to do:
+- Selection of the appearance of the pieces
+- Chess clock
+- Login panel
 
 
 ## Acknowledgements
-Give credit here.
-- This project was inspired by...
-- This project was based on [this tutorial](https://www.example.com).
-- Many thanks to...
+- This project was inspired by lichess.org.
 
 
 ## Contact
-Created by [@flynerdpl](https://www.flynerd.pl/) - feel free to contact me!
-
-
-<!-- Optional -->
-<!-- ## License -->
-<!-- This project is open source and available under the [... License](). -->
-
-<!-- You don't have to include all sections - just the one's relevant to your project -->
+Created by abcslawek - feel free to contact me!
