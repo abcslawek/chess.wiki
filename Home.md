@@ -13,13 +13,13 @@
 * [Room for Improvement](#room-for-improvement)
 * [Acknowledgements](#acknowledgements)
 * [Contact](#contact)
-<!-- * [License](#license) -->
+
 
 
 ## General Information
 - Chess is a game created in Java, it uses a swing gui, the computer makes moves using the minimax algorithm, after entering and confirming the nickname, you can check the ranking of players. There are three colors of the chessboard to choose from.
 - I undertook to create this project because I want to become a java junior developer.
-<!-- You don't have to answer all the questions - just the ones relevant to your project. -->
+
 
 
 ## Technologies Used
@@ -41,7 +41,7 @@ List the ready features here:
 
 ## Screenshots
 ![chessScreenshot](https://user-images.githubusercontent.com/56951671/220776668-5c313dd8-4ab2-48c6-9062-80210bd31485.png)
-<!-- If you have screenshots you'd like to share, include them here. -->
+
 
 
 
@@ -54,7 +54,7 @@ To run the game, download the chessApp.zip file from this [_link_](https://drive
 ## Usage
 In order to win against the computer and climb up the rank of players, you need to know the rules of chess, create a new game, choose a game against the computer and the color of the pieces we want to play, then by choosing specific pieces and the squares to go to, we must make the enemy king not will have nowhere to run.
 
-<!-- `write-your-code-here` -->
+
 
 
 ## Project Status
